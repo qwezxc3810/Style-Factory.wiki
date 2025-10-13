@@ -385,6 +385,6 @@ const generatedCode = useMemo(() => {
 
 ## 다음 단계
 
-- [Architecture](Architecture) - 프로젝트 구조 이해하기
+- [Architecture](Architecture) - 프로젝트 구조 이해
 - [Component API](Component-API) - 컴포넌트 API 문서
 - [Code Generators](Code-Generators) - 코드 생성기 상세 분석
