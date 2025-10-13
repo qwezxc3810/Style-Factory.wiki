@@ -673,6 +673,5 @@ export const generateTailwindCode = (type, properties) => {
 
 ## 다음 단계
 
-- [Development Guide](Development-Guide) - 개발 환경 설정 및 워크플로우
-- [Customization](Customization) - 프로젝트 커스터마이징 가이드
-- [Contributing](Contributing) - 기여 방법
+- [Development Guide](Development-Guide) - 개발 가이드
+
