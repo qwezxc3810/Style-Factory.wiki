@@ -294,7 +294,7 @@ npm run lint
 
 - [Features](Features) - 기능 상세 가이드
 - [Architecture](Architecture) - 프로젝트 구조 이해
-- [Development Guide](Development-Guide) - 개발에 참여하기
+- [Development Guide](Development-Guide) - 개발 가이드
 
 ---
 
