@@ -561,4 +561,3 @@ export const Btn = ({ selectedComponent, setSelectedComponent }) => {
 
 - [Code Generators](Code-Generators) - 코드 생성기 상세 문서
 - [Development Guide](Development-Guide) - 개발 가이드
-- [Customization](Customization) - 커스터마이징 가이드
