@@ -83,7 +83,7 @@ StyleFactory는 React 컴포넌트의 스타일을 시각적으로 설정하고,
 
 StyleFactory는 오픈소스 프로젝트입니다. 버그 리포트, 기능 제안, 코드 기여 등 모든 형태의 기여를 환영합니다!
 
-- [개발 가이드]([Development Guide](https://github.com/qwezxc3810/Style-Factory/wiki/Development-Guide#development-guide))
+- [개발 가이드](https://github.com/qwezxc3810/Style-Factory/wiki/Development-Guide#development-guide))
 - [이슈 생성하기](https://github.com/qwezxc3810/Style-Factory/issues/new)
 - [Pull Request 보내기](https://github.com/qwezxc3810/Style-Factory/pulls)
 
