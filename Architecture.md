@@ -277,7 +277,10 @@ Layout (State 소유)
 ```
 
 ### 데이터 흐름 단계
-![머메이드](https://github.com/user-attachments/assets/60c0a905-abbb-4c63-ab69-3ebdc6ff1a8f)
+
+<a href="{https://github.com/user-attachments/assets/60c0a905-abbb-4c63-ab69-3ebdc6ff1a8f}">
+  <img src="{https://github.com/user-attachments/assets/60c0a905-abbb-4c63-ab69-3ebdc6ff1a8f}" alt="데이터 흐름 다이어그램" style="max-width: 100%; height: auto; border: 1px solid #ddd;">
+</a>
 
 1. **사용자 입력** → InputForm의 입력 필드
 2. **이벤트 핸들러** → `handlePropertyChange` 실행
