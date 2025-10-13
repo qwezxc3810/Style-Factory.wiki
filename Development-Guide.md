@@ -690,6 +690,5 @@ Error: Cannot find module './components/Layout'
 
 ## 다음 단계
 
-- [Contributing](Contributing) - 기여 가이드라인
 - [Code Generators](Code-Generators) - 코드 생성기 상세
-- [Customization](Customization) - 프로젝트 커스터마이징
+
