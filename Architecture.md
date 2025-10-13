@@ -504,5 +504,5 @@ const Preview = lazy(() => import('./components/Preview/Preview.jsx'));
 ## 다음 단계
 
 - [Component API](Component-API) - 컴포넌트 API 문서
-- [Code Generators](Code-Generators) - 코드 생성기 구현 상세
+- [Code Generators](Code-Generators) - 코드 생성기 상세 문서
 - [Development Guide](Development-Guide) - 개발 가이드
