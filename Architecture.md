@@ -278,7 +278,7 @@ Layout (State 소유)
 
 ### 데이터 흐름 단계
 
-![머메이드]("https://github.com/user-attachments/assets/60c0a905-abbb-4c63-ab69-3ebdc6ff1a8f")
+![머메이드](<img width="3000" height="300" alt="Image" src="https://github.com/user-attachments/assets/60c0a905-abbb-4c63-ab69-3ebdc6ff1a8f" />)
 
 1. **사용자 입력** → InputForm의 입력 필드
 2. **이벤트 핸들러** → `handlePropertyChange` 실행
