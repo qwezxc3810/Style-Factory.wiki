@@ -1,4 +1,4 @@
-# Features
+# Contributing 
 
 StyleFactory의 모든 기능을 상세히 설명합니다.
 
