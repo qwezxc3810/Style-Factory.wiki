@@ -277,33 +277,7 @@ Layout (State 소유)
 ```
 
 ### 데이터 흐름 단계
-
-```mermaid
-graph TD
-    %% 1단계: 입력 및 이벤트 처리
-    subgraph A[1. 입력 및 이벤트 처리]
-        A1[사용자 입력] --> A2(InputForm의 입력 필드);
-        A2 --> A3(이벤트 핸들러: handlePropertyChange);
-    end
-
-    %% 2단계: 상태 업데이트
-    subgraph B[2. 상태 업데이트]
-        A3 --> B1{State 업데이트};
-        B1 --> B2{Layout의 setProperties 호출};
-    end
-
-    %% 3단계: 렌더링 및 출력
-    subgraph C[3. 렌더링 및 출력]
-        B2 --> C1(리렌더링 시작);
-        C1 --> C2{Layout과 자식 컴포넌트 재렌더링};
-        C2 --> C3(코드 생성 시작);
-        C3 --> C4{Preview의 useMemo가 새로운 코드 생성};
-        C4 --> C5(프리뷰 업데이트);
-        C5 --> C6{새로운 스타일로 컴포넌트 렌더링};
-    end
-
-    A --> B
-    B --> C
+![머메이드](https://github.com/user-attachments/assets/60c0a905-abbb-4c63-ab69-3ebdc6ff1a8f)
 
 1. **사용자 입력** → InputForm의 입력 필드
 2. **이벤트 핸들러** → `handlePropertyChange` 실행
