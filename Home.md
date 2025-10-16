@@ -93,5 +93,4 @@ StyleFactory는 오픈소스 프로젝트입니다. 버그 리포트, 기능 제
 
 ---
 
-**시작할 준비가 되셨나요?** [Getting Started](Getting-Started) 페이지로 이동하세요!
 
